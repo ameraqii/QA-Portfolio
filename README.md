@@ -39,5 +39,5 @@ I hold the ISTQB Certified Tester Foundation Level (CTFL) certification and have
 - ISTQB Certified Tester Foundation Level (CTFL)
 
 ### 📫 Contact Me
-- LinkedIn: [Your LinkedIn URL]
-- Email: [Your Email]
+- LinkedIn: https://www.linkedin.com/in/amira-mahmod-eraqi-6b9156b7/
+- Email:amira.eraqi@gmail.com
