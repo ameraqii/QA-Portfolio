@@ -36,7 +36,7 @@ I hold the ISTQB Certified Tester Foundation Level (CTFL) certification and have
 - API Validation
 
 ### 🎓 Certifications
-- ISTQB Certified Tester Foundation Level (CTFL)
+- ISTQB Certified Tester Foundation Level (Code 260420026)
 
 ### 📫 Contact Me
 - LinkedIn: https://www.linkedin.com/in/amira-mahmod-eraqi-6b9156b7/
