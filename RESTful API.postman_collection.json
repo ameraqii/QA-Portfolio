@@ -1,0 +1,209 @@
+{
+  "info": {
+    "_postman_id": "d45d423e-d735-414f-b5c8-17a40c2fface",
+    "name": "RESTful API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "49711190",
+    "_collection_link": "https://go.postman.co/collection/49711190-d45d423e-d735-414f-b5c8-17a40c2fface?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GetAllObjects",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{Base_URL}}/objects",
+          "host": [
+            "{{Base_URL}}"
+          ],
+          "path": [
+            "objects"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetSingleObject",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{Base_URL}}/objects/{{id}}",
+          "host": [
+            "{{Base_URL}}"
+          ],
+          "path": [
+            "objects",
+            "{{id}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CreateNewObject",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "var responseBody = pm.response.json();\r\nvar productId = responseBody.id;\r\nconsole.log(productId);\r\npm.collectionVariables.set(\"id\",productId);\r\n\r\n"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": \"4\",\r\n    \"name\": \"Apple iPhone 40, 640GB\",\r\n    \"data\": {\r\n        \"price\": 389.99,\r\n        \"color\": \"Purple-blue\"\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{Base_URL}}/objects",
+          "host": [
+            "{{Base_URL}}"
+          ],
+          "path": [
+            "objects"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UpdateAnObject",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": \"ff808181a09d98f701a13afc0ef76018\",\r\n    \"name\": \"Apple iPhone 40, 640GB\",\r\n    \"createdAt\": 1791990959863,\r\n    \"data\": {\r\n        \"price\": 389.99,\r\n        \"color\": \"Purple-blue-yellow\"\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{Base_URL}}/objects/{{id}}",
+          "host": [
+            "{{Base_URL}}"
+          ],
+          "path": [
+            "objects",
+            "{{id}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PartiallyUpdateObject",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n {\r\n  \"name\": \"Yahia-Yusuf\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{Base_URL}}/objects/{{id}}",
+          "host": [
+            "{{Base_URL}}"
+          ],
+          "path": [
+            "objects",
+            "{{id}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeleteAnObject",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{Base_URL}}/objects/{{id}}",
+          "host": [
+            "{{Base_URL}}"
+          ],
+          "path": [
+            "objects",
+            "{{id}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CheckingStatus",
+      "request": {
+        "method": "HEAD",
+        "header": [],
+        "url": {
+          "raw": "{{Base_URL}}/objects",
+          "host": [
+            "{{Base_URL}}"
+          ],
+          "path": [
+            "objects"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "AllowedMethods4endpoint",
+      "request": {
+        "method": "OPTIONS",
+        "header": [],
+        "url": {
+          "raw": "{{Base_URL}}/objects",
+          "host": [
+            "{{Base_URL}}"
+          ],
+          "path": [
+            "objects"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "id",
+      "value": ""
+    }
+  ]
+}
